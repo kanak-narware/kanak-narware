@@ -43,10 +43,6 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanak-narware&layout=compact&hide_border=true&title_color=0f9d58&text_color=2d6a4f&bg_color=ffffff" alt="Top languages">
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kanak-narware&hide_border=true&ring=0f9d58&fire=16a085&currStreakLabel=0f9d58&sideLabels=2d6a4f&dates=52b788" alt="GitHub contribution streak">
-</div>
-
 ## 🤝 Let's connect
 
 If you are building something meaningful, learning in public, or looking for a teammate, feel free to open an issue or start a conversation through one of my repositories.
