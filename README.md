@@ -39,7 +39,6 @@
 ## 📊 GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kanak-narware&show_icons=true&hide_border=true&title_color=0f9d58&icon_color=16a085&text_color=2d6a4f&bg_color=ffffff" alt="Kanak's GitHub stats">
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanak-narware&layout=compact&hide_border=true&title_color=0f9d58&text_color=2d6a4f&bg_color=ffffff" alt="Top languages">
 </div>
 
