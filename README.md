@@ -27,15 +27,6 @@
 | [voicebox](https://github.com/kanak-narware/voicebox) | An open-source voice synthesis studio powered by Qwen3-TTS |
 | [Project2-VCIA](https://github.com/kanak-narware/Project2-VCIA) | Voice caller identification project |
 
-## 🧰 What I work with
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0f9d58?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/AI%20%26%20ML-16a085?style=for-the-badge&logo=google gemini&logoColor=white" alt="AI and ML">
-  <img src="https://img.shields.io/badge/Voice%20Tech-198754?style=for-the-badge&logo= soundcloud&logoColor=white" alt="Voice technology">
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-146c43?style=for-the-badge&logo=git&logoColor=white" alt="Git and GitHub">
-</p>
-
 ## 📊 GitHub at a glance
 
 <div align="center">
